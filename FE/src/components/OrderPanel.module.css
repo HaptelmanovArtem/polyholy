@@ -1,0 +1,138 @@
+.panel {
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid transparent;
+}
+
+.buyPanel {
+  background: rgba(166, 227, 161, 0.06);
+  border-color: rgba(166, 227, 161, 0.2);
+}
+
+.sellPanel {
+  background: rgba(243, 139, 168, 0.06);
+  border-color: rgba(243, 139, 168, 0.2);
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.panelTitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #cdd6f4;
+}
+
+.buyLabel {
+  color: #a6e3a1;
+}
+
+.sellLabel {
+  color: #f38ba8;
+}
+
+.close {
+  background: none;
+  border: none;
+  color: #6c7086;
+  cursor: pointer;
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.close:hover {
+  color: #cdd6f4;
+  background: #2a2a3e;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.rowLabel {
+  font-size: 0.78rem;
+  color: #6c7086;
+  flex-shrink: 0;
+}
+
+.rowValue {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #cdd6f4;
+}
+
+.input {
+  background: #11111b;
+  border: 1px solid #2a2a3e;
+  border-radius: 6px;
+  color: #cdd6f4;
+  font-size: 0.875rem;
+  padding: 5px 10px;
+  width: 120px;
+  text-align: right;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #89b4fa;
+}
+
+.input::-webkit-inner-spin-button,
+.input::-webkit-outer-spin-button {
+  opacity: 0.4;
+}
+
+.submit {
+  margin-top: 4px;
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.submit:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.submitBuy {
+  background: rgba(166, 227, 161, 0.2);
+  color: #a6e3a1;
+  border: 1px solid rgba(166, 227, 161, 0.35);
+}
+
+.submitBuy:not(:disabled):hover {
+  background: rgba(166, 227, 161, 0.3);
+}
+
+.submitSell {
+  background: rgba(243, 139, 168, 0.2);
+  color: #f38ba8;
+  border: 1px solid rgba(243, 139, 168, 0.35);
+}
+
+.submitSell:not(:disabled):hover {
+  background: rgba(243, 139, 168, 0.3);
+}
+
+.slug {
+  font-size: 0.7rem;
+  color: #45475a;
+  margin: 0;
+  text-align: right;
+  font-family: monospace;
+}
